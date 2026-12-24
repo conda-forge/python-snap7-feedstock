@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: python-snap7
-  version: "3.8.0"
+  version: "3.9.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/python_snap7-${{ version }}.tar.gz
-  sha256: fb1e562a2c85929d7ae997793af122a09e78c838bfad3f2f1f97302ce1fe860d
+  sha256: 4b6280aff9255afe1a29a95226a1797dbb1f9bfeb68b59ebc77f8a7d619d05f8
 
 build:
   number: 0
